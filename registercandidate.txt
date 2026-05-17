@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Girakee - Digital Transformation & Custom Software</title>
+  <meta name="description" content="We craft Web/Mobile Apps and implement AI Automation on Cloud solutions with embedded Cyber Security.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Open Sans', sans-serif; }
+    h1, h2, h3, h4, .font-heading { font-family: 'Poppins', sans-serif; font-weight: 700; }
+    html { scroll-behavior: smooth; }
+      select {height:48px}
+  </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#138496',
+            'primary-light': '#17a2b8',
+            dark: '#1a1a2e',
+            'dark-light': '#16213e',
+            'text-dark': '#2c3e50',
+            'text-muted': '#6c757d',
+            border: '#dee2e6',
+            'bg-light': '#f8f9fa',
+          }
+        }
+      }
+    }
+  </script>
+
+
+<body class="bg-white text-text-dark leading-relaxed">
+  
+
+  <!-- ==================== REGISTER SECTION ==================== -->
+  <section id="register" class="bg-white">
+    <!-- Register Header -->
+    <div class="bg-gradient-to-br from-dark to-dark-light pt-20 pb-14 px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-heading text-white mb-3">
+        Intern <span class="text-primary-light">Registration</span>
+      </h2>
+      <p class="text-white/70 max-w-[560px] mx-auto">
+        Complete your registration in 3 steps and secure your spot in the Girakee On-the-Job Training Program.
+      </p>
+    </div>
+
+    <!-- Progress Steps -->
+    <div class="bg-white border-b border-border py-6 px-8">
+      <div class="max-w-[800px] mx-auto flex items-center">
+        <div class="flex items-center flex-1">
+          <div class="flex items-center gap-3">
+            <div id="step-1-indicator" class="w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm transition-all bg-primary text-white">1</div>
+            <span class="text-sm font-semibold hidden sm:block text-dark">Personal Details</span>
+          </div>
+          <div id="step-1-line" class="flex-1 h-0.5 mx-4 transition-all bg-border"></div>
+        </div>
+        <div class="flex items-center flex-1">
+          <div class="flex items-center gap-3">
+            <div id="step-2-indicator" class="w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm transition-all bg-border text-text-muted">2</div>
+            <span id="step-2-label" class="text-sm font-semibold hidden sm:block text-text-muted">Academic & Preferences</span>
+          </div>
+          <div id="step-2-line" class="flex-1 h-0.5 mx-4 transition-all bg-border"></div>
+        </div>
+        <div class="flex items-center">
+          <div class="flex items-center gap-3">
+            <div id="step-3-indicator" class="w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm transition-all bg-border text-text-muted">3</div>
+            <span id="step-3-label" class="text-sm font-semibold hidden sm:block text-text-muted">Payment (Razorpay)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form Content -->
+    <div class="max-w-[800px] mx-auto px-8 py-10">
+      
+      <!-- Step 1: Personal Information -->
+      <div id="step-1-content">
+        <div class="bg-white border border-border rounded-2xl p-8 mb-6">
+          <h3 class="text-lg font-heading text-dark mb-1">Personal Information</h3>
+          <p class="text-text-muted text-sm mb-6 pb-4 border-b border-border">
+            Please provide your correct personal details — these will appear on your internship certificate.
+          </p>
+
+          <div class="space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">First Name *</label>
+                <input type="text" id="firstName" placeholder="First name" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+              </div>
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">Last Name *</label>
+                <input type="text" id="lastName" placeholder="Last name" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">Email Address *</label>
+                <input type="email" id="email" placeholder="your@email.com" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+              </div>
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">Mobile Number *</label>
+                <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">Date of Birth *</label>
+                <input type="date" id="dob" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+              </div>
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">Gender</label>
+                <select id="gender" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+                  <option value="">Select</option>
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                  <option value="other">Prefer not to say</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block font-semibold text-sm text-text-dark mb-1.5">Current City *</label>
+              <input type="text" id="city" placeholder="City, State" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+            </div>
+
+            <div>
+              <label class="block font-semibold text-sm text-text-dark mb-1.5">LinkedIn Profile URL</label>
+              <input type="url" id="linkedin" placeholder="https://linkedin.com/in/yourprofile" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-end">
+          <button onclick="goToStep(2)" class="bg-primary text-white px-8 py-4 rounded-lg font-bold flex items-center gap-2 hover:bg-primary-light hover:-translate-y-0.5 transition-all">
+            Next: Academic Details
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2: Academic Information -->
+      <div id="step-2-content" class="hidden">
+        <div class="bg-white border border-border rounded-2xl p-8 mb-6">
+          <h3 class="text-lg font-heading text-dark mb-1">Academic & Technical Background</h3>
+          <p class="text-text-muted text-sm mb-6 pb-4 border-b border-border">
+            Help us place you on the most suitable project based on your education and skills.
+          </p>
+
+          <div class="space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">Highest Qualification *</label>
+                <select id="qualification" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+                  <option value="">Select</option>
+                  <option value="B.E. / B.Tech">B.E. / B.Tech</option>
+                  <option value="MCA">MCA</option>
+                  <option value="BCA">BCA</option>
+                  <option value="B.Sc (CS/IT)">B.Sc (CS/IT)</option>
+                  <option value="M.Tech / ME">M.Tech / ME</option>
+                  <option value="MBA (Tech)">MBA (Tech)</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">Year of Graduation *</label>
+                <select id="graduationYear" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+                  <option value="">Select</option>
+                  <option value="2025">2025</option>
+                  <option value="2024">2024</option>
+                  <option value="2023">2023</option>
+                  <option value="Still Studying (2025–26)">Still Studying (2025–26)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">College / University *</label>
+                <input type="text" id="college" placeholder="Name of institution" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+              </div>
+              <div>
+                <label class="block font-semibold text-sm text-text-dark mb-1.5">Aggregate % / CGPA</label>
+                <input type="text" id="grade" placeholder="e.g. 8.5 CGPA or 78%" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+              </div>
+            </div>
+
+            <div>
+              <label class="block font-semibold text-sm text-text-dark mb-1.5">Preferred Domain *</label>
+              <select id="domain" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors">
+                <option value="">Select your preference</option>
+                <option value="Web / Mobile App Development">Web / Mobile App Development</option>
+                <option value="Artificial Intelligence & ML">Artificial Intelligence & ML</option>
+                <option value="Cloud & DevOps">Cloud & DevOps</option>
+                <option value="Cyber Security">Cyber Security</option>
+                <option value="UI/UX Design">UI/UX Design</option>
+                <option value="Data Analytics & BI">Data Analytics & BI</option>
+                <option value="Software Testing & QA">Software Testing & QA</option>
+                <option value="Open to any domain">Open to any domain</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block font-semibold text-sm text-text-dark mb-3">Technical Skills (select all that apply)</label>
+              <div class="flex flex-wrap gap-3" id="skills-container">
+                <!-- Skills will be dynamically added -->
+              </div>
+            </div>
+
+            <div>
+              <label class="block font-semibold text-sm text-text-dark mb-1.5">Brief About Yourself</label>
+              <textarea id="about" placeholder="Tell us about your projects, interests, or anything relevant about your background..." rows="4" class="w-full border-2 border-border rounded-lg px-4 py-3 text-sm text-text-dark bg-white outline-none focus:border-primary transition-colors resize-y min-h-[80px]"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-between">
+          <button onclick="goToStep(1)" class="border-2 border-border text-text-muted px-6 py-4 rounded-lg font-semibold flex items-center gap-2 hover:border-primary hover:text-dark transition-all">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            Back
+          </button>
+          <button onclick="proceedToPayment()" class="bg-primary text-white px-8 py-4 rounded-lg font-bold flex items-center gap-2 hover:bg-primary-light hover:-translate-y-0.5 transition-all">
+            Proceed to Payment
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JavaScript -->
+  <script>
+    // Mobile Menu Toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('menu-icon');
+      const closeIcon = document.getElementById('close-icon');
+      
+      menu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('menu-icon');
+      const closeIcon = document.getElementById('close-icon');
+      
+      menu.classList.add('hidden');
+      menuIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+    }
+
+    // Enquiry Type Selection
+    let selectedEnquiryType = 'business';
+    
+    function selectEnquiryType(type) {
+      selectedEnquiryType = type;
+      const types = ['business', 'internship', 'general'];
+      
+      types.forEach(t => {
+        const btn = document.getElementById(`btn-${t}`);
+        if (t === type) {
+          btn.className = 'flex items-center gap-2 border-2 px-4 py-2.5 rounded-lg text-sm font-semibold transition-all border-primary bg-primary/10 text-dark';
+        } else {
+          btn.className = 'flex items-center gap-2 border-2 px-4 py-2.5 rounded-lg text-sm font-semibold transition-all border-border bg-white text-text-muted hover:border-primary hover:text-dark';
+        }
+      });
+    }
+
+    // Registration Form Steps
+    let currentStep = 1;
+    const skills = ['Python', 'JavaScript', 'Java', 'React / React Native', 'Node.js', 'SQL / Databases', 'AWS / Azure / GCP', 'ML / Data Science', 'Figma / UI Tools'];
+    let selectedSkills = [];
+
+    // Initialize skills checkboxes
+    document.addEventListener('DOMContentLoaded', function() {
+      const skillsContainer = document.getElementById('skills-container');
+      skills.forEach(skill => {
+        const label = document.createElement('label');
+        label.className = 'flex items-center gap-2 border-2 rounded-lg px-4 py-2.5 text-sm cursor-pointer transition-all border-border bg-bg-light text-text-muted';
+        label.innerHTML = `
+          <input type="checkbox" onchange="toggleSkill('${skill}', this)" class="accent-primary">
+          ${skill}
+        `;
+        skillsContainer.appendChild(label);
+      });
+    });
+
+    function toggleSkill(skill, checkbox) {
+      const label = checkbox.parentElement;
+      if (checkbox.checked) {
+        selectedSkills.push(skill);
+        label.className = 'flex items-center gap-2 border-2 rounded-lg px-4 py-2.5 text-sm cursor-pointer transition-all border-primary bg-primary/10 text-dark';
+      } else {
+        selectedSkills = selectedSkills.filter(s => s !== skill);
+        label.className = 'flex items-center gap-2 border-2 rounded-lg px-4 py-2.5 text-sm cursor-pointer transition-all border-border bg-bg-light text-text-muted';
+      }
+    }
+
+    function validateStep(step) {
+      if (step === 1) {
+        const firstName = document.getElementById('firstName').value;
+        const lastName = document.getElementById('lastName').value;
+        const email = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
+        const city = document.getElementById('city').value;
+        return firstName && lastName && email && phone && city;
+      }
+      if (step === 2) {
+        const qualification = document.getElementById('qualification').value;
+        const graduationYear = document.getElementById('graduationYear').value;
+        const college = document.getElementById('college').value;
+        const domain = document.getElementById('domain').value;
+        return qualification && graduationYear && college && domain;
+      }
+      return true;
+    }
+
+    function goToStep(step) {
+      if (step > currentStep && !validateStep(currentStep)) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+      
+      currentStep = step;
+      
+      // Update step indicators
+      for (let i = 1; i <= 3; i++) {
+        const indicator = document.getElementById(`step-${i}-indicator`);
+        const line = document.getElementById(`step-${i}-line`);
+        const label = document.getElementById(`step-${i}-label`);
+        
+        if (i < step) {
+          indicator.className = 'w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm transition-all bg-primary text-white';
+          indicator.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+          if (line) line.className = 'flex-1 h-0.5 mx-4 transition-all bg-primary';
+        } else if (i === step) {
+          indicator.className = 'w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm transition-all bg-primary text-white';
+          indicator.textContent = i;
+          if (label) label.className = 'text-sm font-semibold hidden sm:block text-dark';
+        } else {
+          indicator.className = 'w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm transition-all bg-border text-text-muted';
+          indicator.textContent = i;
+          if (line) line.className = 'flex-1 h-0.5 mx-4 transition-all bg-border';
+          if (label) label.className = 'text-sm font-semibold hidden sm:block text-text-muted';
+        }
+      }
+      
+      // Show/hide content
+      document.getElementById('step-1-content').classList.toggle('hidden', step !== 1);
+      document.getElementById('step-2-content').classList.toggle('hidden', step !== 2);
+      
+      window.scrollTo({ top: document.getElementById('register').offsetTop, behavior: 'smooth' });
+    }
+
+    function proceedToPayment() {
+      if (!validateStep(2)) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+      
+      // Open Razorpay payment link
+      window.open('https://rzp.io/rzp/rutCXlcb','_self');
+    }
+
+    // Form submission
+    document.getElementById('enquiry-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you! Your enquiry has been submitted. We will get back to you within 24 hours.');
+      this.reset();
+    });
+  </script>
+
